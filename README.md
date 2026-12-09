@@ -31,3 +31,8 @@ This is an independent educational prototype, not an official IISE or KEEN mappi
 - [IISE Body of Knowledge](https://www.iise.org/Details.aspx?id=43631)
 - [Habits of Entrepreneurial Mindset](https://engineeringunleashed.com/card/101)
 - [EM & ISE ambassador deck](https://engineeringunleashed.com/card/3437)
+
+
+## Professional Society Leadership and Strategic Planning
+
+Explore the [IISE Organizational Explorer](professional-society-leadership-and-strategic-planning/IISE_Organizational_Explorer.html), an interactive map of IISE governance and leadership. The working [IISE Ambassador Field Guide](https://iise-ambassador-field-guide.amomenipour.chatgpt.site) contains the related EM ambassador resources.
